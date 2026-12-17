@@ -354,7 +354,7 @@ function wrap2(text, max) {
 }
 
 // ---------- link buttons ------------------------------------------------------
-const BUTTONS = [["linkedin", "LinkedIn", id.links.linkedin], ["email", "Email", id.links.email], ["repos", "All repositories", `${id.links.github}?tab=repositories`]];
+const BUTTONS = [["portfolio", "Portfolio", id.links.portfolio], ["linkedin", "LinkedIn", id.links.linkedin], ["email", "Email", id.links.email], ["repos", "All repositories", `${id.links.github}?tab=repositories`]];
 function button(ink, label) {
   const w = Math.round(label.length * 9.4 + 62), h = 40;
   return `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 ${w} ${h}" width="${w}" height="${h}" role="img" aria-label="${esc(label)}"><title>${esc(label)}</title><style>/*@fonts*/.c-ink{fill:${ink.ink}}.c-accent{fill:${ink.accent}}</style>` +
